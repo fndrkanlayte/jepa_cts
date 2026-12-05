@@ -1,0 +1,20 @@
+# Path registry. Set DATA_ROOT to where the datasets, checkpoints, latents,
+# and compiled graphs live, then adjust the per-env entries if needed.
+# All core modules read paths only from this file (src.common.load_paths).
+
+data_root: ./data
+
+checkpoints:
+  tworoom: ./data/tworooms_hf
+  reacher: ./data/reacher_hf
+  pusht: ./data/pusht_hf
+  cube: ./data/cube_hf
+
+datasets:
+  tworoom: ./data/datasets/tworoom.h5
+  reacher: ./data/datasets/reacher.h5
+  pusht: ./data/datasets/pusht_expert_train.h5
+  cube: ./data/datasets/ogbench/cube_single_expert.h5
+
+latents_root: ./data/latents
+graphs_root: ./data/graphs

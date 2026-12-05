@@ -1,0 +1,13 @@
+env: cube
+action_dim: 5
+frameskip: 5
+gamma: 0.95
+eps_quantile: 0.25
+knn_k: 10
+goal_reward_sigma: 1.0
+vi_tol: 1.0e-6
+vi_max_iter: 2000
+eval:
+  num_eval: 50
+  goal_offset_steps: 25
+  eval_budget: 50

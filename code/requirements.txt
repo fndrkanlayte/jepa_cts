@@ -1,0 +1,15 @@
+numpy
+scipy
+torch
+torchvision
+faiss-cpu
+h5py
+hdf5plugin
+pyyaml
+scikit-learn
+hydra-core
+dm_control==1.0.39
+mujoco==3.9.0
+# The frozen LeWM world-model stack (encoder + predictor) and its dataset
+# loaders are provided by the stable_worldmodel / stable_pretraining packages
+# from the LeWM release; install those to load checkpoints and datasets.
